@@ -1,6 +1,6 @@
 # Full-View Continuation for Display-Scale Single-Image Dehazing
 
-Official implementation for **"Low-Frequency Drift in Display-Scale Dehazing: Full-View Continuation Without Added Parameters"** (*Displays*), by Chunhua Cai, Jimei Gao, Qian Bai, Pengming Hu, and Wenhao Xu.
+Official implementation for **"Low-Frequency Drift in Display-Scale Dehazing: Full-View Continuation Without Added Parameters"**.
 
 Single-image dehazing networks trained on $256\times256$ crops exhibit smooth, nearly achromatic low-frequency residual drift when evaluated on full display frames. Continuing optimization of pretrained weights near display resolution with micro-batch gradient accumulation, frozen BatchNorm statistics (`Eval-BN`), and optional size-calibrated orthonormal Fourier supervision (`NormFFT`) reduces this drift with **zero added parameters** and unchanged inference latency.
 
